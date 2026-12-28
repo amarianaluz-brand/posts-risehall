@@ -2,7 +2,7 @@
    Feed, carrossel, reels gravados pelo cliente (capa + roteiro prévio + roteiro oficial em áudio), destaques (capa + stories) e Chat.
    TROCAR ao copiar: CHAVE, CLIENTE, QUEM (chave 'cliente'), os textos do chat e o ENVIO_URL depois do Apps Script.
    Sem ENVIO_URL os pedidos ficam só neste aparelho; com o URL do Apps Script vão para a planilha e o Drive. */
-const ENVIO_URL = '';
+const ENVIO_URL = 'https://script.google.com/macros/s/AKfycbyfhyi03WGkltv3mEsfw9N7xANNscEdA7wql30jzchKnMBhJxQA-gX9gsoIyBKVcWmo/exec';
 const CHAVE = 'posts-risehall-v1';
 const CLIENTE = 'Rafaela';
 const EQUIPE = ['Mari'];  // quem é da StudioLuz (histórico em cinza; o resto aparece na cor do cliente)
